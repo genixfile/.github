@@ -1,0 +1,2 @@
+# .github
+Genixfile organisation profile
